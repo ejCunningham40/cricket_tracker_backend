@@ -114,3 +114,34 @@ Run all tests using pytest:
 ```shell
 pytest
 ```
+
+
+
+## DUMMY DATA
+### Create User
+```json
+{
+  "email": "admin@example.com",
+  "username": "admin",
+  "first_name": "Ethan",
+  "last_name": "Cunningham",
+  "password": "@Ej725267",
+  "role": "admin",
+  "phone_number": "0609760598"
+}
+```
+### Create Training Session 
+```json
+{
+  "notes": "Test Note",
+  "bowling_length": 45,
+  "technical_balls_bowled": 0,
+  "target_balls_bowled": 0,
+  "practice_balls_bowled": 36,
+  "bowling_intensity": 7,
+  "batting_length": 30,
+  "batting_intensity": 4,
+  "fielding_length": 0,
+  "fielding_intensity": 0
+}
+```
